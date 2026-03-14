@@ -1,0 +1,15 @@
+# Dépendances
+node_modules/
+
+# Fichiers de test
+docker-compose.yml
+*.yml
+*.yaml
+
+# Logs
+docker-cli.log
+*.log
+
+# Système
+.DS_Store
+.env

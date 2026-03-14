@@ -1,0 +1,9 @@
+{
+  "name": "docker-compose-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to manage docker-compose.yml files",
+  "main": "docker-compose-cli.js",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
